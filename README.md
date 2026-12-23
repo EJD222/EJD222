@@ -23,10 +23,8 @@
     <td valign="middle" width="62%">
       <ul>
         <li>🚀 Currently working with <b>NestJS</b> and <b>React</b></li>
-        <li>🛸 Learning <b>full stack</b>, <b>mobile dev</b>, and <b>AI automation</b></li>
-        <li>🌌 Building <b>full-stack projects, mobile apps, and AI &amp; automation solutions</b></li>
-        <li>🪐 Shipping cross-platform apps with <b>Flutter / Dart</b> and <b>.NET MAUI</b></li>
-        <li>📡 Reach me at <b>elmaliajanediaz@gmail.com</b></li>
+        <li>🌌 Exploring <b>AI &amp; automation</b></li>
+        <li>☁️ Currently interested in <b>cloud</b> with <b>AWS</b></li>
       </ul>
     </td>
     <td valign="middle" width="38%" align="center">
@@ -132,7 +130,6 @@
 
 <div align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=EJD222&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&title_color=A371F7&icon_color=36BCF7&text_color=c9d1d9&bg_color=0B0E23" height="165" alt="stats"/>
-  <img src="https://streak-stats.demolab.com?user=EJD222&hide_border=true&background=0B0E23&stroke=A371F7&ring=FE428E&fire=FE428E&currStreakNum=c9d1d9&currStreakLabel=36BCF7&sideNums=c9d1d9&sideLabels=c9d1d9&dates=8b949e" height="165" alt="streak"/>
 </div>
 
 <div align="center">
@@ -143,8 +140,6 @@
 <div align="center">
 
 ✦ ˚ · 　 🌌 　 ✶ 　 👾 　 ✦ ˚ · 　 ⭐ 　 ✶ 　 🚀 　 · ˚ ✦ 　 ✶ 　 🪐 　 · ˚ ✦
-
-<img src="https://visitor-badge.laobi.icu/badge?page_id=EJD222.EJD222&left_text=Profile%20Views&color=A371F7" alt="profile views"/>
 
 </div>
 
