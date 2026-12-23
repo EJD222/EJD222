@@ -24,7 +24,7 @@
       <ul>
         <li>🚀 Currently working with <b>NestJS</b> and <b>React</b></li>
         <li>🌌 Exploring <b>AI &amp; automation</b></li>
-        <li>☁️ Currently interested in <b>cloud</b> with <b>AWS</b></li>
+        <li>☁️ Interested in <b>cloud computing</b> with <b>AWS</b> and <b>GCP</b></li>
       </ul>
     </td>
     <td valign="middle" width="38%" align="center">
